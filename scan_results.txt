@@ -1,0 +1,4 @@
+Scan results for 127.0.0.1
+========================================
+Port 135 - epmap
+Port 445 - microsoft-ds
